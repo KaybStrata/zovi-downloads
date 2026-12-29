@@ -1,8 +1,8 @@
-version: 0.5.2
+version: 0.6.0
 files:
-  - url: Zovi-Setup-0.5.2-x64.exe
-    sha512: qPrvV/hIR6fPnjGh6CG/AwrrT0QZWkJm5DnA9LWjfJ4sY8hqGUFg/ybaGw4eeC61bDMilfI6KTsx4jBpEScrjw==
-    size: 173184366
-path: Zovi-Setup-0.5.2-x64.exe
-sha512: qPrvV/hIR6fPnjGh6CG/AwrrT0QZWkJm5DnA9LWjfJ4sY8hqGUFg/ybaGw4eeC61bDMilfI6KTsx4jBpEScrjw==
-releaseDate: '2026-12-29T09:15:44.222Z'
+  - url: Zovi-Setup-0.6.0-x64.exe
+    sha512: pPsPVum+Qato/uGyD+RoczjP2BLUYTlU/OqPcQQbdH0BrTU/joB5DABD6ZQs0utuexaQo37ttWU6SwvgVjc0cA==
+    size: 173187723
+path: Zovi-Setup-0.6.0-x64.exe
+sha512: pPsPVum+Qato/uGyD+RoczjP2BLUYTlU/OqPcQQbdH0BrTU/joB5DABD6ZQs0utuexaQo37ttWU6SwvgVjc0cA==
+releaseDate: '2026-12-29T10:42:32.162Z'
