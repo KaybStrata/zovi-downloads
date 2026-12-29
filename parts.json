@@ -1,21 +1,21 @@
 {
- "file": "Zovi-Setup-0.3.1-x64.exe",
+ "file": "Zovi-Setup-0.3.2-x64.exe",
  "parts": [
   {
-   "name": "Zovi-Setup-0.3.1-x64.exe.0",
+   "name": "Zovi-Setup-0.3.2-x64.exe.0",
    "size": 45000000
   },
   {
-   "name": "Zovi-Setup-0.3.1-x64.exe.1",
+   "name": "Zovi-Setup-0.3.2-x64.exe.1",
    "size": 45000000
   },
   {
-   "name": "Zovi-Setup-0.3.1-x64.exe.2",
+   "name": "Zovi-Setup-0.3.2-x64.exe.2",
    "size": 45000000
   },
   {
-   "name": "Zovi-Setup-0.3.1-x64.exe.3",
-   "size": 33799780
+   "name": "Zovi-Setup-0.3.2-x64.exe.3",
+   "size": 33798355
   }
  ]
 }
