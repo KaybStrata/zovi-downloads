@@ -1,21 +1,29 @@
 {
- "file": "Zovi-Setup-0.7.0-x64.exe",
+ "file": "Zovi-Setup-0.8.0-x64.exe",
  "parts": [
   {
-   "name": "Zovi-Setup-0.7.0-x64.exe.0",
+   "name": "Zovi-Setup-0.8.0-x64.exe.0",
    "size": 45000000
   },
   {
-   "name": "Zovi-Setup-0.7.0-x64.exe.1",
+   "name": "Zovi-Setup-0.8.0-x64.exe.1",
    "size": 45000000
   },
   {
-   "name": "Zovi-Setup-0.7.0-x64.exe.2",
+   "name": "Zovi-Setup-0.8.0-x64.exe.2",
    "size": 45000000
   },
   {
-   "name": "Zovi-Setup-0.7.0-x64.exe.3",
-   "size": 38196287
+   "name": "Zovi-Setup-0.8.0-x64.exe.3",
+   "size": 45000000
+  },
+  {
+   "name": "Zovi-Setup-0.8.0-x64.exe.4",
+   "size": 45000000
+  },
+  {
+   "name": "Zovi-Setup-0.8.0-x64.exe.5",
+   "size": 5178773
   }
  ]
 }
